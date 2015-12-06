@@ -1,5 +1,6 @@
 All functions are, by default, public.
 ####Methods:
+Overloading is supported.
 Methods that return a value should be declared as:
 ```
 ReturnType: Name(param1, param2, ...) = {
