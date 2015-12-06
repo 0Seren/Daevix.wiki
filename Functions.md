@@ -21,9 +21,13 @@ ReturnType: (params) -> {...}
 
 ####Parameters
 Standard: `(Type: name, Type: name, ...)`
+
 0 or More: `(Type*: name)`
+
 1 or More: `(Type+: name)`
+
 0 or 1: `(Type?: name)`
+
 Default: `(Type: name = value)`
 
 ####Call
