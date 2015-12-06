@@ -68,8 +68,8 @@ name2.destroy(params?)
 ####Abstract
 ```
 abstract class Name {
-  abstract ReturnType: Name()
-  abstract Name()
+  abstract ReturnType: name1()
+  abstract name2()
 }
 ```
 ####Inheritance
