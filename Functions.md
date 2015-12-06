@@ -1,6 +1,5 @@
 All functions are, by default, public.
 ####Methods:
-Overloading is supported.
 Methods that return a value should be declared as:
 ```
 ReturnType: Name(param1, param2, ...) = {
@@ -14,6 +13,12 @@ Name(param1, param2, ...) {
 }
 ```
 \*These actually return `Nil`
+####Overloading
+Overloading of functions is supported:
+```
+String: print(String: s) = ...
+String: print(String: s1, String s2) = ...
+```
 
 ####Anonymous Functions
 ```
