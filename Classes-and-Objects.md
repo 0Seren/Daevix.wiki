@@ -7,20 +7,20 @@ class Name {
 ####Generics
 ```
 class Name<T, ...> {
-
+  ...
 }
 ```
 ####Singleton
 ```
 singleton Name {
-
+  ...
 }
 ```
 ####Object Data Members
 Visible to the whole class.
 ```
 class Name {
-  Type: name = ...
+  Type: name = value
   ...
 }
 ```
