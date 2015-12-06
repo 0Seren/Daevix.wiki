@@ -65,3 +65,42 @@ Type: name = new Type(params)
 Type: name2
 name2.destroy(params?)
 ```
+####Abstract
+```
+abstract class Name {
+  abstract ReturnType: Name()
+  abstract Name()
+}
+```
+####Inheritance
+```
+class Name extends Foo, Bar, Baz {
+  ...
+}
+```
+By default all functions will override superclass' definitions. To call a super class, do:
+```
+class Foo {
+  String: print() = ...
+}
+
+class Baz {
+  String: print() = ...
+  String: print_twice() = ...
+}
+
+class Name extends Foo, Baz {
+  String: print1() = {
+    super.print()
+    ...
+  }
+  String: print2() = {
+    ...
+    super[Baz].print()
+  }
+  String: print_twice() = {
+    super.print_twice()
+  }
+}
+```
+Super, unless specified otherwise, will refer to the first class in the extends list that has the method. So `super.print()` in the above example is equivalent to `super[Foo].print()` and `super.print_twice()` is equivalent to `super[Baz].print_twice()`. It's not recommended that you do this as a change in the extends list could result in unwanted behavior. 
