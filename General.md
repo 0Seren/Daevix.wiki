@@ -4,7 +4,6 @@ namespace Daevix.collection
 ```
 ####Include Statements
 ```
-include <'relative/path/to/file.daevix'>
 include <namespace.name.class>
 include <namespace.name.$>
 ```
