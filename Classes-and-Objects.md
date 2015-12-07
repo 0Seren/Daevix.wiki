@@ -17,7 +17,7 @@ singleton Name {
 }
 ```
 ####Object Data Members
-Visible to the whole class.
+Visible to the whole class and other classes of the same name.
 ```
 class Name {
   Type: name = value
@@ -53,7 +53,6 @@ Destructors are optional and should only be used when you want to perform some s
 ```
 Type: name
 Type: name = [params]
-Type: name = Type(params)
 Type: name = new Type(params)
 ```
 ####Destructions
@@ -104,3 +103,18 @@ class Name extends Foo, Baz {
 }
 ```
 Super, unless specified otherwise, will refer to the first class in the extends list that has the method. So `super.print()` in the above example is equivalent to `super[Foo].print()` and `super.print_twice()` is equivalent to `super[Baz].print_twice()`. It's not recommended that you do this as a change in the extends list could result in unwanted behavior. 
+####Call Function
+```
+class Foo { 
+  call(Int: i) { ... }
+  Foo: call(String: s) = ... 
+}
+singleton Foo {
+  call(String: s) { ... }
+  Foo: call(Int: i) = ...
+}
+Foo("blue") #will invoke 'call(String: s)' in the singleton.
+Foo: f = Foo(5) #will invoke 'Foo: call(Int: i)' in the singleton.
+f(7) #will invoke 'call(Int: i)' in the class.
+Foo f2 = f("red") #will invoke 'call(String: s)' in the class.
+```
