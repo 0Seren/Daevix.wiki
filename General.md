@@ -1,5 +1,7 @@
 ####Namespace
-`namespace Daevix.collection`
+```
+namespace Daevix.collection
+```
 ####Include Statements
 ```
 include <'relative/path/to/file.daevix'>
