@@ -17,10 +17,11 @@ singleton Name {
 }
 ```
 ####Object Data Members
-Visible to the whole class and other classes of the same name.
+Visible to the whole class and, defaultly, other classes of the same name.
 ```
 class Name {
   Type: name = value
+  private[this] Type: name2 = value
   ...
 }
 ```
